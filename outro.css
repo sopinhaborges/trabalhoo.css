@@ -1,0 +1,23 @@
+h1{
+    font-style: oblique;
+    color: saddlebrown;
+    font-size: 58px;
+}
+h2{
+    font-style: oblique;
+    color: sienna;
+    font-size: 34px;
+
+}
+body{
+    background: color#ddc1a6;
+}
+.soso{
+    width: 320px;
+}
+p{
+    
+    font-size: 34px;
+    color:sienna;
+    font-style: bold;
+}

@@ -1,0 +1,36 @@
+h1{
+    font-style: oblique;
+    color: saddlebrown;
+    font-size: 56px;
+}
+
+ul{
+    font-style:oblique;
+    color: black;
+    font-size: 18px;
+}
+h2{
+    font-style: oblique;
+    color: sienna;
+    font-size: 38px;
+
+}
+h3{
+    font-style: normal;
+    font-size: 30px;
+    color: #513b1c;
+}
+p{
+    font-size: large;
+    font-size: 20px;
+}
+a{
+    font-style: italic;
+    color:peru ;
+}
+body{
+    background-color:#ffedcb;
+}
+.foto{
+    width: 256px;
+}
